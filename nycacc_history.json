@@ -546,7 +546,7 @@
  "119915": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -834,7 +834,7 @@
  "123894": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "13 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -936,7 +936,7 @@
  "127159": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Bunny Rabbit"
@@ -980,7 +980,7 @@
  "127160": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Bunny Rabbit"
@@ -1415,7 +1415,7 @@
  "135530": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -1827,7 +1827,7 @@
  "145118": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -1921,7 +1921,7 @@
  "145966": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -1989,7 +1989,7 @@
  "150048": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -2142,7 +2142,7 @@
  "152376": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -2608,7 +2608,7 @@
  "159878": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -2697,7 +2697,7 @@
  "163999": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -2799,7 +2799,7 @@
  "164915": {
   "_firstSeen": "2026-09-24T23:30:48.221170Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "15 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -2959,7 +2959,7 @@
  "166440": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -2992,7 +2992,7 @@
  "167649": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -3073,7 +3073,7 @@
  "167821": {
   "_firstSeen": "2026-11-26T04:30:46.463053Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -3103,6 +3103,7 @@
   "type": "Cat",
   "weight": "16.3 lbs",
   "youTubeIds": [
+   "xeQC-zWfH_U",
    "Oor1a4hRGBc"
   ]
  },
@@ -3438,7 +3439,7 @@
  "175474": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -3637,7 +3638,7 @@
  "177745": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -3699,7 +3700,7 @@
  "179401": {
   "_firstSeen": "2026-11-09T20:00:44.873792Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -4121,7 +4122,7 @@
  "185156": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -4190,7 +4191,7 @@
  "185783": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "11 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -4283,7 +4284,7 @@
  "186647": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -4726,7 +4727,7 @@
  "192440": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -4846,7 +4847,7 @@
  "193623": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -4909,7 +4910,7 @@
  "194349": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -5150,7 +5151,7 @@
  "197115": {
   "_firstSeen": "2026-10-14T16:00:46.877769Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -5199,7 +5200,7 @@
  "197776": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Bunny Rabbit"
@@ -5320,7 +5321,7 @@
  "198710": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -5396,7 +5397,7 @@
  "199009": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -5447,7 +5448,7 @@
  "199327": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -5535,7 +5536,7 @@
  "200029": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -5610,7 +5611,7 @@
  "200666": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -5662,7 +5663,7 @@
  "201185": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -5777,7 +5778,7 @@
  "202526": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -5824,7 +5825,7 @@
  "203016": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -5908,7 +5909,7 @@
  "203674": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -6262,7 +6263,7 @@
  "206452": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "14 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -6298,7 +6299,7 @@
  "206890": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "14 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -6456,7 +6457,7 @@
  "208262": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -6546,7 +6547,7 @@
  "208536": {
   "_firstSeen": "2026-10-27T05:30:42.010381Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -6888,7 +6889,7 @@
  "210397": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -7062,7 +7063,7 @@
  "211859": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -7110,7 +7111,7 @@
  "211917": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -7181,7 +7182,7 @@
  "212282": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -7341,7 +7342,7 @@
  "213226": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -7941,7 +7942,7 @@
  "217193": {
   "_firstSeen": "2026-08-27T23:30:50.784600Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -8103,7 +8104,7 @@
  "217787": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Siberian Husky"
@@ -8227,7 +8228,7 @@
  "218298": {
   "_firstSeen": "2026-07-13T16:00:55.266517Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -8283,7 +8284,7 @@
  "218603": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -8532,7 +8533,7 @@
  "220027": {
   "_firstSeen": "2026-09-22T22:30:48.109192Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -8603,7 +8604,7 @@
  "220276": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -8862,7 +8863,7 @@
  "221057": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -9105,7 +9106,7 @@
  "222035": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -9278,7 +9279,7 @@
  "222398": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -9354,7 +9355,7 @@
  "222421": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -9486,7 +9487,7 @@
  "223022": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -9783,7 +9784,7 @@
  "223775": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -10199,7 +10200,7 @@
  "225640": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -10244,7 +10245,7 @@
  "225700": {
   "_firstSeen": "2026-10-05T23:30:46.364054Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -10482,7 +10483,7 @@
  "226406": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -10516,7 +10517,7 @@
  "226461": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -10715,7 +10716,7 @@
  "227016": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -10874,7 +10875,7 @@
  "227500": {
   "_firstSeen": "2026-11-28T17:00:48.187655Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -11108,7 +11109,7 @@
  "228020": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -11153,7 +11154,7 @@
  "228190": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -11482,7 +11483,7 @@
  "229617": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "11 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -11680,7 +11681,7 @@
  "229787": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Bunny Rabbit"
@@ -11823,7 +11824,7 @@
  "229951": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Bunny Rabbit"
@@ -11864,7 +11865,7 @@
  "230042": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -12025,7 +12026,7 @@
  "230732": {
   "_firstSeen": "2026-10-08T17:00:47.303618Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -12065,7 +12066,7 @@
  "230978": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -12100,7 +12101,7 @@
  "231251": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -12314,7 +12315,7 @@
  "232751": {
   "_firstSeen": "2026-09-02T05:00:46.756908Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -12554,7 +12555,7 @@
  "233434": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -12589,7 +12590,7 @@
  "233442": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -12820,7 +12821,7 @@
  "233975": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -12868,7 +12869,7 @@
  "234005": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "15 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -13017,7 +13018,7 @@
  "234695": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -13149,7 +13150,7 @@
  "234741": {
   "_firstSeen": "2026-06-04T17:30:57.573474Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -13248,7 +13249,7 @@
  "234762": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -13354,7 +13355,7 @@
  "234827": {
   "_firstSeen": "2026-07-01T17:00:51.403211Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -13537,7 +13538,7 @@
  "235429": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Florida White"
@@ -13729,7 +13730,7 @@
  "236019": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -14031,7 +14032,7 @@
  "236597": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "11 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -14191,7 +14192,7 @@
  "237198": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -14420,7 +14421,7 @@
  "237727": {
   "_firstSeen": "2026-12-13T06:30:41.145685Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -14450,7 +14451,7 @@
  "237833": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -14498,7 +14499,7 @@
  "237847": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -14875,7 +14876,7 @@
  "238477": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -14997,7 +14998,7 @@
  "238855": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -15041,7 +15042,7 @@
  "238868": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -15240,7 +15241,7 @@
  "239247": {
   "_firstSeen": "2026-09-26T14:00:46.900739Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Rabbit - Domestic"
@@ -15276,7 +15277,7 @@
  "239269": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -15353,7 +15354,7 @@
  "239421": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -15690,7 +15691,7 @@
  "239847": {
   "_firstSeen": "2026-05-27T20:30:53.585186Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -15772,7 +15773,7 @@
  "239965": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -15813,7 +15814,7 @@
  "239967": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -15847,7 +15848,7 @@
  "240108": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -15984,7 +15985,7 @@
  "240264": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -16169,7 +16170,7 @@
  "240561": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -16428,7 +16429,7 @@
  "240801": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -16819,7 +16820,7 @@
  "241237": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -16871,7 +16872,7 @@
  "241239": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -17487,7 +17488,7 @@
  "242246": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -17772,7 +17773,7 @@
  "242683": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -17848,7 +17849,7 @@
  "242794": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -17925,7 +17926,7 @@
  "242950": {
   "_firstSeen": "2026-10-08T17:00:47.303618Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Rabbit - Domestic"
@@ -18013,7 +18014,7 @@
  "243041": {
   "_firstSeen": "2026-11-28T23:00:48.164234Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -18164,7 +18165,7 @@
  "243276": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -18612,7 +18613,7 @@
  "243518": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -18734,7 +18735,7 @@
  "243561": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -19008,7 +19009,7 @@
  "244252": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -19228,7 +19229,7 @@
  "244531": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -19807,7 +19808,7 @@
  "245028": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "11 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -20038,7 +20039,7 @@
  "245258": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -20191,7 +20192,7 @@
  "245386": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -20709,7 +20710,7 @@
  "245785": {
   "_firstSeen": "2026-09-16T13:00:46.628189Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -20782,7 +20783,7 @@
  "245930": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -21017,7 +21018,7 @@
  "246086": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -21281,7 +21282,7 @@
  "246399": {
   "_firstSeen": "2026-05-26T21:30:54.306204Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -21323,7 +21324,7 @@
  "246401": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -21442,7 +21443,7 @@
  "246625": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -21894,7 +21895,7 @@
  "246897": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -21945,7 +21946,7 @@
  "246901": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -22099,7 +22100,7 @@
  "246953": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -22468,7 +22469,7 @@
  "247179": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -22596,7 +22597,7 @@
  "247375": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -22803,7 +22804,7 @@
  "247634": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -22936,7 +22937,7 @@
  "247724": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -22991,7 +22992,7 @@
  "247811": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -23037,7 +23038,7 @@
  "247815": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -23080,7 +23081,7 @@
  "247819": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -23197,7 +23198,7 @@
  "247918": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -23234,7 +23235,7 @@
  "247921": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -23265,7 +23266,7 @@
  "247929": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -23300,7 +23301,7 @@
  "248018": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -23350,7 +23351,7 @@
  "248019": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -23878,7 +23879,7 @@
  "248418": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -23963,7 +23964,7 @@
  "248421": {
   "_firstSeen": "2026-11-02T00:00:48.720509Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -24038,7 +24039,7 @@
  "248480": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -25145,7 +25146,7 @@
  "249270": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -25182,7 +25183,7 @@
  "249278": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -25839,7 +25840,7 @@
  "249603": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -26222,7 +26223,7 @@
  "249650": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -26258,7 +26259,7 @@
  "249651": {
   "_firstSeen": "2026-06-12T16:00:53.333563Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -26372,7 +26373,7 @@
  "249723": {
   "_firstSeen": "2026-06-23T14:30:51.298272Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -26495,7 +26496,7 @@
  "249798": {
   "_firstSeen": "2026-06-05T19:30:52.717518Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -27060,7 +27061,7 @@
  "250011": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "11 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -27169,7 +27170,7 @@
  "250085": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -27341,7 +27342,7 @@
  "250127": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -27394,7 +27395,7 @@
  "250148": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -28097,7 +28098,7 @@
  "250459": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -28154,7 +28155,7 @@
  "250461": {
   "_firstSeen": "2026-06-03T20:00:51.179948Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -29226,7 +29227,7 @@
  "250879": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -29279,7 +29280,7 @@
  "250880": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -29763,7 +29764,7 @@
  "251078": {
   "_firstSeen": "2026-05-26T19:01:01.800474Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -29856,7 +29857,7 @@
  "251101": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -30467,7 +30468,7 @@
  "251357": {
   "_firstSeen": "2026-06-03T16:30:50.355967Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -30764,7 +30765,7 @@
  "251494": {
   "_firstSeen": "2026-06-03T16:30:50.355967Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -31151,7 +31152,7 @@
  "251585": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -31446,7 +31447,7 @@
  "251679": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -31540,7 +31541,7 @@
  "251695": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -31856,7 +31857,7 @@
  "251812": {
   "_firstSeen": "2026-05-30T20:01:00.792139Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -32849,7 +32850,7 @@
  "252220": {
   "_firstSeen": "2026-06-07T15:00:46.807469Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -33135,7 +33136,7 @@
  "252311": {
   "_firstSeen": "2026-05-26T21:30:54.306204Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Abyssinian"
@@ -34302,7 +34303,7 @@
  "252556": {
   "_firstSeen": "2026-11-22T21:00:55.010428Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Small Mixed Breed"
@@ -34485,7 +34486,7 @@
  "252607": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -35684,7 +35685,7 @@
  "252921": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -35816,7 +35817,7 @@
  "252942": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -36093,7 +36094,7 @@
  "253017": {
   "_firstSeen": "2026-06-22T17:01:02.102601Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -38228,7 +38229,7 @@
  "253415": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -38352,7 +38353,7 @@
  "253418": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -38503,7 +38504,7 @@
  "253458": {
   "_firstSeen": "2026-06-04T17:30:57.573474Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -40879,7 +40880,7 @@
  "253877": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -42521,7 +42522,7 @@
  "254052": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -42682,7 +42683,7 @@
  "254066": {
   "_firstSeen": "2026-11-11T15:30:42.090775Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Labrador Retriever"
@@ -42961,7 +42962,7 @@
  "254135": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -44282,7 +44283,7 @@
  "254316": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -44664,7 +44665,7 @@
  "254354": {
   "_firstSeen": "2026-06-06T17:00:49.530372Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -51286,7 +51287,7 @@
  "255067": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -51549,7 +51550,7 @@
  "255077": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -51695,7 +51696,7 @@
  "255081": {
   "_firstSeen": "2026-05-28T23:00:57.186555Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -55077,7 +55078,7 @@
  "255317": {
   "_firstSeen": "2026-05-29T17:30:53.737911Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -56055,7 +56056,7 @@
  "255374": {
   "_firstSeen": "2026-05-30T15:00:59.981480Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -59671,7 +59672,7 @@
  "255696": {
   "_firstSeen": "2026-06-01T17:00:53.805844Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -62392,7 +62393,7 @@
  "255904": {
   "_firstSeen": "2026-06-12T16:00:53.333563Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -64403,7 +64404,7 @@
  "256082": {
   "_firstSeen": "2026-06-06T20:30:55.086950Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -66830,7 +66831,7 @@
  "256300": {
   "_firstSeen": "2026-06-07T21:00:46.762557Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -69637,7 +69638,7 @@
  "256507": {
   "_firstSeen": "2026-06-09T20:01:00.999241Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -70349,7 +70350,7 @@
  "256604": {
   "_firstSeen": "2026-06-10T21:30:51.208136Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -71025,7 +71026,7 @@
  "256656": {
   "_firstSeen": "2026-07-28T13:30:46.197914Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -74092,7 +74093,7 @@
  "256914": {
   "_firstSeen": "2026-06-14T21:01:02.871265Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -74347,7 +74348,7 @@
  "256937": {
   "_firstSeen": "2026-07-14T13:00:47.435694Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -74528,7 +74529,7 @@
  "256959": {
   "_firstSeen": "2026-06-15T16:00:50.574994Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -75285,7 +75286,7 @@
  "257024": {
   "_firstSeen": "2026-12-05T21:00:54.820Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -75878,7 +75879,7 @@
  "257062": {
   "_firstSeen": "2026-06-13T14:30:50.115403Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -76661,7 +76662,7 @@
  "257118": {
   "_firstSeen": "2026-06-16T21:31:04.737872Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -77263,7 +77264,7 @@
  "257171": {
   "_firstSeen": "2026-07-13T16:00:55.266517Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Large Mixed Breed",
@@ -77475,7 +77476,7 @@
  "257181": {
   "_firstSeen": "2026-06-17T16:30:58.758240Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -77725,7 +77726,7 @@
  "257207": {
   "_firstSeen": "2026-06-20T13:30:50.319104Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -79135,7 +79136,7 @@
  "257372": {
   "_firstSeen": "2026-07-09T16:00:50.909717Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -79675,7 +79676,7 @@
  "257406": {
   "_firstSeen": "2026-06-29T14:30:48.574283Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -82390,7 +82391,7 @@
  "257653": {
   "_firstSeen": "2026-06-23T17:00:57.351275Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Abyssinian"
@@ -86583,7 +86584,7 @@
  "257967": {
   "_firstSeen": "2026-07-20T15:00:54.090312Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -92500,7 +92501,7 @@
  "258416": {
   "_firstSeen": "2026-07-26T16:30:51.366003Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -93062,7 +93063,7 @@
  "258453": {
   "_firstSeen": "2026-09-14T21:00:54.813639Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -98153,7 +98154,7 @@
  "258806": {
   "_firstSeen": "2026-07-07T14:00:51.934553Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -100666,7 +100667,7 @@
  "258987": {
   "_firstSeen": "2026-07-09T13:30:48.067029Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -104174,7 +104175,7 @@
  "259277": {
   "_firstSeen": "2026-07-13T16:00:55.266517Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -104760,7 +104761,7 @@
  "259320": {
   "_firstSeen": "2026-07-13T18:31:06.993394Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -106814,7 +106815,7 @@
  "259465": {
   "_firstSeen": "2026-08-07T00:30:49.423233Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -107148,7 +107149,7 @@
  "259482": {
   "_firstSeen": "2026-07-16T16:00:52.027852Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -109964,7 +109965,7 @@
  "259653": {
   "_firstSeen": "2026-09-12T16:30:48.221360Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -110261,7 +110262,7 @@
  "259671": {
   "_firstSeen": "2026-09-04T14:30:47.336937Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -111041,7 +111042,7 @@
  "259739": {
   "_firstSeen": "2026-07-18T14:30:51.115774Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -113664,7 +113665,7 @@
  "259984": {
   "_firstSeen": "2026-07-26T16:30:51.366003Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -114517,7 +114518,7 @@
  "260042": {
   "_firstSeen": "2026-07-22T15:30:52.970330Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -119125,7 +119126,7 @@
  "260407": {
   "_firstSeen": "2026-08-13T14:00:55.495771Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -121158,7 +121159,7 @@
  "260528": {
   "_firstSeen": "2026-07-28T16:00:56.395958Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -122037,7 +122038,7 @@
  "260617": {
   "_firstSeen": "2026-08-14T14:00:49.570497Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -122271,7 +122272,7 @@
  "260633": {
   "_firstSeen": "2026-07-31T15:30:49.238996Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -124431,7 +124432,7 @@
  "260809": {
   "_firstSeen": "2026-08-16T20:00:50.206764Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -129315,7 +129316,7 @@
  "261236": {
   "_firstSeen": "2026-09-17T14:30:49.647340Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -129761,7 +129762,7 @@
  "261266": {
   "_firstSeen": "2026-08-01T14:30:47.373877Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -131460,7 +131461,7 @@
  "261402": {
   "_firstSeen": "2026-08-21T12:30:47.531313Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -131580,7 +131581,7 @@
  "261406": {
   "_firstSeen": "2026-08-07T00:30:49.423233Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -133181,7 +133182,7 @@
  "261576": {
   "_firstSeen": "2026-08-07T00:30:49.423233Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -133831,7 +133832,7 @@
  "261621": {
   "_firstSeen": "2026-08-15T13:00:55.789274Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -134359,7 +134360,7 @@
  "261650": {
   "_firstSeen": "2026-08-19T17:01:06.917650Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -134428,7 +134429,7 @@
  "261652": {
   "_firstSeen": "2026-08-08T14:00:50.297038Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -134706,7 +134707,7 @@
  "261676": {
   "_firstSeen": "2026-08-09T18:30:50.193320Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -134986,7 +134987,7 @@
  "261700": {
   "_firstSeen": "2026-08-08T13:30:47.728759Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -135118,7 +135119,7 @@
  "261704": {
   "_firstSeen": "2026-08-10T01:00:46.230819Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -138120,7 +138121,7 @@
  "261950": {
   "_firstSeen": "2026-08-17T18:30:54.345057Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Longhair"
@@ -138681,7 +138682,7 @@
  "261980": {
   "_firstSeen": "2026-08-11T17:30:56.842183Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -139362,7 +139363,7 @@
  "262030": {
   "_firstSeen": "2026-09-04T21:01:03.720560Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -139712,7 +139713,7 @@
  "262063": {
   "_firstSeen": "2026-08-13T14:00:55.495771Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Bunny Rabbit"
@@ -140474,7 +140475,7 @@
  "262144": {
   "_firstSeen": "2026-08-18T13:30:50.902669Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -140701,7 +140702,7 @@
  "262155": {
   "_firstSeen": "2026-08-24T13:30:50.737552Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -142795,7 +142796,7 @@
  "262306": {
   "_firstSeen": "2026-08-17T18:30:54.345057Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -142833,7 +142834,7 @@
  "262307": {
   "_firstSeen": "2026-08-17T21:00:56.371738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -143951,7 +143952,7 @@
  "262410": {
   "_firstSeen": "2026-09-10T14:30:51.368382Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -147075,7 +147076,7 @@
  "262667": {
   "_firstSeen": "2026-08-21T19:00:59.845008Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -147498,7 +147499,7 @@
  "262689": {
   "_firstSeen": "2026-08-23T14:00:47.961770Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -147793,7 +147794,8 @@
  },
  "262709": {
   "_firstSeen": "2026-08-23T19:00:52.976309Z",
-  "_gone": false,
+  "_gone": true,
+  "_goneDate": "2026-12-14T10:00:40.852727Z",
   "_lastSeen": "2026-12-13T22:30:45.559614Z",
   "age": "2 Years",
   "breeds": [
@@ -149821,7 +149823,7 @@
  "262910": {
   "_firstSeen": "2026-09-03T16:30:54.127541Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -150883,7 +150885,7 @@
  "263054": {
   "_firstSeen": "2026-08-24T14:30:47.373844Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -151147,7 +151149,7 @@
  "263076": {
   "_firstSeen": "2026-08-24T15:30:49.945565Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -153551,7 +153553,7 @@
  "263298": {
   "_firstSeen": "2026-08-26T21:30:47.651162Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -153821,7 +153823,7 @@
  "263311": {
   "_firstSeen": "2026-09-21T17:30:52.517155Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -154662,7 +154664,7 @@
  "263380": {
   "_firstSeen": "2026-09-17T21:30:58.719791Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -156015,7 +156017,7 @@
  "263477": {
   "_firstSeen": "2026-09-10T18:00:52.712048Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -156345,7 +156347,7 @@
  "263501": {
   "_firstSeen": "2026-08-31T22:01:06.179756Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -156409,7 +156411,7 @@
  "263503": {
   "_firstSeen": "2026-08-29T15:00:48.476339Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -156694,7 +156696,7 @@
  "263533": {
   "_firstSeen": "2026-08-29T15:00:48.476339Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -156739,7 +156741,7 @@
  "263536": {
   "_firstSeen": "2026-08-30T20:00:50.197016Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -158245,7 +158247,7 @@
  "263676": {
   "_firstSeen": "2026-10-22T16:30:49.496803Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -159202,7 +159204,7 @@
  "263740": {
   "_firstSeen": "2026-09-02T14:30:50.968619Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -160597,7 +160599,7 @@
  "263835": {
   "_firstSeen": "2026-09-09T16:30:52.590888Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -161191,7 +161193,7 @@
  "263889": {
   "_firstSeen": "2026-09-19T15:00:48.109363Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -161985,7 +161987,7 @@
  "263942": {
   "_firstSeen": "2026-09-08T17:30:54.353502Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -163563,7 +163565,7 @@
  "264092": {
   "_firstSeen": "2026-09-04T18:00:50.774409Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -165992,7 +165994,7 @@
  "264358": {
   "_firstSeen": "2026-09-08T20:31:00.244600Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -166935,7 +166937,7 @@
  "264414": {
   "_firstSeen": "2026-09-11T16:30:58.442617Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -167590,7 +167592,7 @@
  "264471": {
   "_firstSeen": "2026-10-13T13:00:44.506491Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -168454,7 +168456,7 @@
  "264519": {
   "_firstSeen": "2026-09-15T15:00:48.695285Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -169827,7 +169829,7 @@
  "264643": {
   "_firstSeen": "2026-09-16T17:30:51.615078Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -170966,7 +170968,7 @@
  "264751": {
   "_firstSeen": "2026-10-14T20:00:49.508552Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -170999,7 +171001,7 @@
  "264752": {
   "_firstSeen": "2026-09-12T13:00:44.454078Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -171076,7 +171078,7 @@
  "264759": {
   "_firstSeen": "2026-10-02T18:30:49.046613Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -171821,7 +171823,7 @@
  "264823": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -172632,7 +172634,7 @@
  "264871": {
   "_firstSeen": "2026-09-17T18:30:51.028621Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -173091,7 +173093,7 @@
  "264926": {
   "_firstSeen": "2026-09-14T21:00:54.813639Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -173248,7 +173250,7 @@
  "264942": {
   "_firstSeen": "2026-09-16T17:30:51.615078Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -173492,7 +173494,7 @@
  "264959": {
   "_firstSeen": "2026-09-17T14:30:49.647340Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Smooth Hair"
@@ -174312,7 +174314,7 @@
  "265018": {
   "_firstSeen": "2026-09-17T14:30:49.647340Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -174593,7 +174595,7 @@
  "265045": {
   "_firstSeen": "2026-09-27T20:30:50.506625Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -174610,8 +174612,11 @@
   "locationInShelter": "PAC - Dog Room",
   "name": "Wiggle Girl",
   "photos": [
-   "https://nycacc.shelterbuddy.com/storage/image/6f9b2d88c71449a79840ee3d866e698b-1794782674-1794782679-jpeg/512---n",
-   "https://nycacc.shelterbuddy.com/storage/image/ccff53d4c4ab41ee8240074f18e4c9bb-1794780283-1794780283-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/6f9b2d88c71449a79840ee3d866e698b-1794782674-1797216964-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/ccff53d4c4ab41ee8240074f18e4c9bb-1794780283-1797216941-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/96017a36d61a4d268305b8189cefa1d6-1797204764-1797204764-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/b6d8056816064da29cc36f054ec87ddf-1797204763-1797204763-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/87dcde568cb948cb8f079289486d8196-1797204762-1797204762-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/16c14245cdc94ecd8391a814f2605032-1794780283-1794780283-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/fb9dd709f7c14c82af2eb1badd1e32e7-1794780283-1794780283-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/d4631cadb4f2414f808fd1e995ac4a6a-1791506611-1793018613-jpeg/512---n",
@@ -174867,7 +174872,7 @@
  "265074": {
   "_firstSeen": "2026-09-13T17:00:47.062074Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -174910,7 +174915,7 @@
  "265075": {
   "_firstSeen": "2026-09-15T22:30:51.547129Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -175131,7 +175136,7 @@
  "265093": {
   "_firstSeen": "2026-09-17T14:30:49.647340Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -176079,7 +176084,7 @@
  "265162": {
   "_firstSeen": "2026-10-01T15:30:58.138912Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -176552,7 +176557,7 @@
  "265240": {
   "_firstSeen": "2026-09-21T17:30:52.517155Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -176772,7 +176777,7 @@
  "265257": {
   "_firstSeen": "2026-10-13T20:00:53.770044Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -176961,7 +176966,7 @@
  "265265": {
   "_firstSeen": "2026-09-15T15:00:48.695285Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Months",
   "breeds": [
    "Bunny Rabbit"
@@ -177029,8 +177034,8 @@
  "265267": {
   "_firstSeen": "2026-09-15T15:00:48.695285Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
-  "age": "5 Months",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
+  "age": "6 Months",
   "breeds": [
    "Bunny Rabbit"
   ],
@@ -177266,8 +177271,8 @@
  "265274": {
   "_firstSeen": "2026-09-15T15:00:48.695285Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
-  "age": "5 Months",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
+  "age": "6 Months",
   "breeds": [
    "Bunny Rabbit"
   ],
@@ -177370,7 +177375,7 @@
  "265279": {
   "_firstSeen": "2026-09-17T18:30:51.028621Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -177409,7 +177414,7 @@
  "265280": {
   "_firstSeen": "2026-09-16T17:30:51.615078Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Bunny Rabbit"
@@ -177485,7 +177490,7 @@
  "265282": {
   "_firstSeen": "2026-10-13T13:00:44.506491Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -177589,7 +177594,7 @@
  "265289": {
   "_firstSeen": "2026-10-12T23:00:44.026250Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -178472,7 +178477,7 @@
  "265373": {
   "_firstSeen": "2026-09-18T20:01:02.635652Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -178700,7 +178705,7 @@
  "265402": {
   "_firstSeen": "2026-09-19T18:00:54.492230Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -179244,7 +179249,7 @@
  "265594": {
   "_firstSeen": "2026-09-30T13:00:53.184241Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -179622,7 +179627,7 @@
  "265620": {
   "_firstSeen": "2026-09-20T13:30:49.438231Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -180025,7 +180030,7 @@
  "265652": {
   "_firstSeen": "2026-09-23T18:00:48.617605Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -180743,7 +180748,7 @@
  "265730": {
   "_firstSeen": "2026-09-26T18:01:05.400629Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -180851,7 +180856,7 @@
  "265735": {
   "_firstSeen": "2026-10-08T17:00:47.303618Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -181984,7 +181989,7 @@
  "265814": {
   "_firstSeen": "2026-09-29T16:30:49.625192Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "13 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -183392,7 +183397,7 @@
  "265926": {
   "_firstSeen": "2026-11-03T21:00:47.924042Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -184789,7 +184794,7 @@
  "266040": {
   "_firstSeen": "2026-09-25T14:30:47.382241Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -185139,7 +185144,7 @@
  "266073": {
   "_firstSeen": "2026-09-29T16:30:49.625192Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -185278,7 +185283,7 @@
  "266096": {
   "_firstSeen": "2026-09-27T00:00:46.966107Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -186081,7 +186086,7 @@
  "266173": {
   "_firstSeen": "2026-09-29T16:30:49.625192Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -186274,7 +186279,7 @@
  "266197": {
   "_firstSeen": "2026-10-13T13:00:44.506491Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "11 Months",
   "breeds": [
    "Large Mixed Breed",
@@ -187306,7 +187311,7 @@
  "266254": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -188024,7 +188029,7 @@
  "266334": {
   "_firstSeen": "2026-10-08T17:00:47.303618Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -188104,7 +188109,7 @@
  "266338": {
   "_firstSeen": "2026-11-18T19:30:52.723906Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -188602,7 +188607,7 @@
  "266416": {
   "_firstSeen": "2026-09-29T21:01:07.416648Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -188635,7 +188640,7 @@
  "266419": {
   "_firstSeen": "2026-10-20T18:00:49.921474Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -188810,7 +188815,7 @@
  "266445": {
   "_firstSeen": "2026-10-07T09:30:41.223269Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -189575,7 +189580,7 @@
  "266547": {
   "_firstSeen": "2026-10-20T22:00:48.271032Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Months",
   "breeds": [
    "Holland Lop"
@@ -189593,8 +189598,8 @@
   "name": "Nova",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/ac22624a9f5743acb381a00d96ef96c1-1796143336-1796143354-jpg/512---n",
-   "https://nycacc.shelterbuddy.com/storage/image/4ed020bb65b14fc39632ccd30e8f557b-1796143336-1796143336-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/808a5f7858c54835a66dcba032a0835c-1796143336-1796143336-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/4ed020bb65b14fc39632ccd30e8f557b-1796143336-1796143336-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/8d2e9007956040e29bcf3413df6f8328-1794236150-1794236169-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/802d83c2b3be40f791b130b0a49982c3-1794236150-1794236150-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/d2535cae26a74145a95c46a1d0c11a40-1794236149-1794236149-jpg/512---n",
@@ -189817,7 +189822,7 @@
  "266565": {
   "_firstSeen": "2026-10-01T15:30:58.138912Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -190918,7 +190923,7 @@
  "266682": {
   "_firstSeen": "2026-10-24T20:00:51.105305Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -191500,7 +191505,7 @@
  "266732": {
   "_firstSeen": "2026-10-24T17:30:51.242707Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -191918,7 +191923,7 @@
  "266766": {
   "_firstSeen": "2026-10-14T16:00:46.877769Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -191952,7 +191957,7 @@
  "266767": {
   "_firstSeen": "2026-10-29T17:30:50.817174Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -192494,7 +192499,7 @@
  "266824": {
   "_firstSeen": "2026-10-22T20:00:50.893978Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -193183,7 +193188,7 @@
  "266906": {
   "_firstSeen": "2026-10-04T22:00:48.208005Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -194205,7 +194210,7 @@
  "266992": {
   "_firstSeen": "2026-10-04T22:00:48.208005Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -194461,7 +194466,7 @@
  "267016": {
   "_firstSeen": "2026-10-08T17:00:47.303618Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -196983,7 +196988,7 @@
  "267218": {
   "_firstSeen": "2026-10-07T17:00:49.332934Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -197226,7 +197231,7 @@
  "267227": {
   "_firstSeen": "2026-10-17T20:00:46.745996Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -197292,7 +197297,7 @@
  "267235": {
   "_firstSeen": "2026-10-06T22:00:48.152706Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -198196,7 +198201,7 @@
  "267281": {
   "_firstSeen": "2026-10-08T17:00:47.303618Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -198511,7 +198516,7 @@
  "267316": {
   "_firstSeen": "2026-10-10T19:00:46.292531Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -198951,7 +198956,7 @@
  "267348": {
   "_firstSeen": "2026-10-07T22:30:50.114Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -199408,7 +199413,7 @@
  "267395": {
   "_firstSeen": "2026-10-09T16:30:47.349385Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -199959,7 +199964,7 @@
  "267452": {
   "_firstSeen": "2026-10-09T16:30:47.349385Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -200057,7 +200062,7 @@
  "267455": {
   "_firstSeen": "2026-10-10T14:30:45.889760Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -201052,7 +201057,7 @@
  "267555": {
   "_firstSeen": "2026-10-09T21:00:49.729412Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -201319,7 +201324,7 @@
  "267576": {
   "_firstSeen": "2026-10-08T17:00:47.303618Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -201564,7 +201569,7 @@
  "267600": {
   "_firstSeen": "2026-10-14T20:00:49.508552Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -201663,7 +201668,7 @@
  "267608": {
   "_firstSeen": "2026-10-24T17:30:51.242707Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -202660,7 +202665,7 @@
  "267683": {
   "_firstSeen": "2026-10-10T14:30:45.889760Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -202702,7 +202707,7 @@
  "267684": {
   "_firstSeen": "2026-10-10T14:30:45.889760Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -202828,7 +202833,7 @@
  "267706": {
   "_firstSeen": "2026-10-15T13:30:45.294999Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -202956,7 +202961,7 @@
  "267709": {
   "_firstSeen": "2026-10-13T13:00:44.506491Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -203360,7 +203365,7 @@
  "267737": {
   "_firstSeen": "2026-10-13T20:00:53.770044Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -203394,7 +203399,7 @@
  "267738": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -204096,7 +204101,7 @@
  "267788": {
   "_firstSeen": "2026-10-16T19:00:50.319384Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -204546,7 +204551,7 @@
  "267829": {
   "_firstSeen": "2026-10-20T13:00:44.080058Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -205835,7 +205840,7 @@
  "267970": {
   "_firstSeen": "2026-10-17T14:00:44.246998Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Bunny Rabbit"
@@ -205990,7 +205995,7 @@
  "267980": {
   "_firstSeen": "2026-10-15T21:00:48.645682Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -206059,7 +206064,7 @@
  "267991": {
   "_firstSeen": "2026-10-17T17:30:47.250404Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -206292,7 +206297,7 @@
  "268001": {
   "_firstSeen": "2026-10-20T22:00:48.271032Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -206416,7 +206421,7 @@
  "268006": {
   "_firstSeen": "2026-10-22T23:30:48.042605Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -207184,7 +207189,7 @@
  "268088": {
   "_firstSeen": "2026-11-11T22:00:46.694301Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -207214,6 +207219,7 @@
   "type": "Cat",
   "weight": "10 lbs",
   "youTubeIds": [
+   "BfrIY6bEGoY",
    "qqPH_NXvg4o",
    "FN_222Jcf8Y"
   ]
@@ -207439,7 +207445,7 @@
  "268113": {
   "_firstSeen": "2026-10-21T17:30:49.229920Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -207780,7 +207786,7 @@
  "268136": {
   "_firstSeen": "2026-10-20T22:00:48.271032Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -207880,7 +207886,7 @@
  "268144": {
   "_firstSeen": "2026-10-17T14:00:44.246998Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -208238,7 +208244,7 @@
  "268168": {
   "_firstSeen": "2026-10-19T18:30:48.530107Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -208396,7 +208402,7 @@
  "268172": {
   "_firstSeen": "2026-10-17T14:00:44.246998Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -208547,7 +208553,7 @@
  "268187": {
   "_firstSeen": "2026-11-08T21:30:45.628670Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Dwarf",
@@ -208819,7 +208825,7 @@
  "268220": {
   "_firstSeen": "2026-10-15T17:30:50.855608Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -209103,7 +209109,7 @@
  "268234": {
   "_firstSeen": "2026-10-19T18:30:48.530107Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -209282,7 +209288,7 @@
  "268241": {
   "_firstSeen": "2026-10-20T22:00:48.271032Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -209589,7 +209595,7 @@
  "268280": {
   "_firstSeen": "2026-10-16T15:00:43.512566Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -210141,7 +210147,7 @@
  "268330": {
   "_firstSeen": "2026-10-22T16:30:49.496803Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -210598,7 +210604,7 @@
  "268371": {
   "_firstSeen": "2026-10-20T22:00:48.271032Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -210883,7 +210889,7 @@
  "268387": {
   "_firstSeen": "2026-10-22T16:30:49.496803Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -210952,7 +210958,7 @@
  "268389": {
   "_firstSeen": "2026-10-22T00:00:48.148322Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -211127,7 +211133,7 @@
  "268398": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -211625,7 +211631,7 @@
  "268467": {
   "_firstSeen": "2026-10-20T22:00:48.271032Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -211659,7 +211665,7 @@
  "268468": {
   "_firstSeen": "2026-10-20T22:00:48.271032Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -211804,7 +211810,7 @@
  "268478": {
   "_firstSeen": "2026-10-21T17:30:49.229920Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -211842,7 +211848,7 @@
  "268479": {
   "_firstSeen": "2026-10-21T17:30:49.229920Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -212042,7 +212048,7 @@
  "268496": {
   "_firstSeen": "2026-10-28T19:00:47.993073Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -213382,7 +213388,7 @@
  "268618": {
   "_firstSeen": "2026-10-22T20:00:50.893978Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -213792,7 +213798,7 @@
  "268633": {
   "_firstSeen": "2026-10-27T17:00:49.640342Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Months",
   "breeds": [
    "Small Mixed Breed"
@@ -213833,7 +213839,7 @@
  "268637": {
   "_firstSeen": "2026-10-29T17:30:50.817174Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -214248,7 +214254,7 @@
  "268669": {
   "_firstSeen": "2026-10-25T21:00:46.479491Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -214362,7 +214368,7 @@
  "268678": {
   "_firstSeen": "2026-11-07T15:00:45.287819Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Lionhead",
@@ -214858,7 +214864,7 @@
  "268706": {
   "_firstSeen": "2026-10-30T21:00:46.642663Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -214956,7 +214962,7 @@
  "268712": {
   "_firstSeen": "2026-10-25T21:00:46.479491Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -215633,7 +215639,7 @@
  "268781": {
   "_firstSeen": "2026-10-28T19:00:47.993073Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -216287,7 +216293,7 @@
  "268810": {
   "_firstSeen": "2026-11-07T01:30:44.603248Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -217279,7 +217285,7 @@
  "268915": {
   "_firstSeen": "2026-10-28T19:00:47.993073Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -217351,7 +217357,7 @@
  "268930": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -217427,7 +217433,7 @@
  "268932": {
   "_firstSeen": "2026-10-24T17:30:51.242707Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -217473,7 +217479,7 @@
  "268942": {
   "_firstSeen": "2026-10-29T22:30:46.752060Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -217799,7 +217805,7 @@
  "268962": {
   "_firstSeen": "2026-10-25T18:00:47.413555Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -218319,7 +218325,7 @@
  "269027": {
   "_firstSeen": "2026-10-30T16:00:45.118697Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -219020,7 +219026,7 @@
  "269110": {
   "_firstSeen": "2026-10-28T23:30:43.149510Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -220407,7 +220413,7 @@
  "269304": {
   "_firstSeen": "2026-10-31T14:00:45.181Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -220550,7 +220556,7 @@
  "269316": {
   "_firstSeen": "2026-11-07T01:30:44.603248Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -220909,7 +220915,7 @@
  "269359": {
   "_firstSeen": "2026-11-02T17:30:49.880354Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -222703,7 +222709,7 @@
  "269528": {
   "_firstSeen": "2026-11-06T21:00:55.459613Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -222745,7 +222751,7 @@
  "269530": {
   "_firstSeen": "2026-11-03T00:00:47.197362Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -222779,7 +222785,7 @@
  "269531": {
   "_firstSeen": "2026-11-03T15:30:43.513183Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -222858,7 +222864,7 @@
  "269533": {
   "_firstSeen": "2026-10-31T14:00:45.181Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -222938,7 +222944,7 @@
  "269541": {
   "_firstSeen": "2026-11-06T15:30:43.618889Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -223487,7 +223493,7 @@
  "269584": {
   "_firstSeen": "2026-11-04T16:30:45.601078Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -224577,7 +224583,7 @@
  "269664": {
   "_firstSeen": "2026-11-06T00:30:47.531676Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -224621,7 +224627,7 @@
  "269669": {
   "_firstSeen": "2026-11-04T22:00:46.626516Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -224662,7 +224668,7 @@
  "269673": {
   "_firstSeen": "2026-11-03T00:00:47.197362Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -224700,7 +224706,7 @@
  "269674": {
   "_firstSeen": "2026-11-02T17:30:49.880354Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Medium Hair"
@@ -224844,7 +224850,7 @@
  "269686": {
   "_firstSeen": "2026-11-20T23:30:49.778431Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -225240,7 +225246,8 @@
  },
  "269711": {
   "_firstSeen": "2026-11-10T20:00:45.569510Z",
-  "_gone": false,
+  "_gone": true,
+  "_goneDate": "2026-12-14T10:00:40.852727Z",
   "_lastSeen": "2026-12-13T22:30:45.559614Z",
   "age": "2 Years",
   "breeds": [
@@ -225353,7 +225360,7 @@
  "269717": {
   "_firstSeen": "2026-11-05T19:00:47.915303Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "13 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -225404,7 +225411,7 @@
  "269719": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -225465,7 +225472,7 @@
  "269738": {
   "_firstSeen": "2026-11-07T19:30:47.658054Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "13 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -225676,7 +225683,7 @@
  "269747": {
   "_firstSeen": "2026-11-09T20:00:44.873792Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -225723,7 +225730,7 @@
  "269748": {
   "_firstSeen": "2026-11-03T15:30:43.513183Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -225863,7 +225870,7 @@
  "269755": {
   "_firstSeen": "2026-11-09T20:00:44.873792Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -225877,7 +225884,7 @@
   "intakeDate": "2026-11-03T06:37:00Z",
   "link": "https://nycacc.app/browse/269755",
   "location": "Manhattan",
-  "locationInShelter": "Dog Isolation Room",
+  "locationInShelter": "Large Dog Adoptions",
   "name": "Doughie",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/9e251c4284a2439fb3aa32a91f3d4600-1795295260-1795295275-jpg/512---n",
@@ -226457,7 +226464,7 @@
  "269778": {
   "_firstSeen": "2026-11-09T20:00:44.873792Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -226643,7 +226650,7 @@
  "269808": {
   "_firstSeen": "2026-11-15T16:00:46.177044Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Weeks",
   "breeds": [
    "Domestic Short Hair"
@@ -226708,7 +226715,7 @@
  "269810": {
   "_firstSeen": "2026-11-15T16:00:46.177044Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Weeks",
   "breeds": [
    "Domestic Short Hair"
@@ -227043,7 +227050,8 @@
  },
  "269831": {
   "_firstSeen": "2026-11-11T22:00:46.694301Z",
-  "_gone": false,
+  "_gone": true,
+  "_goneDate": "2026-12-14T10:00:40.852727Z",
   "_lastSeen": "2026-12-13T22:30:45.559614Z",
   "age": "1 Year",
   "breeds": [
@@ -227291,7 +227299,7 @@
  "269854": {
   "_firstSeen": "2026-11-08T21:30:45.628670Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -227429,7 +227437,7 @@
  "269867": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -227460,7 +227468,7 @@
  "269869": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -227491,7 +227499,7 @@
  "269872": {
   "_firstSeen": "2026-11-06T15:30:43.618889Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Bunny Rabbit"
@@ -227623,7 +227631,7 @@
  "269881": {
   "_firstSeen": "2026-11-12T03:30:42.798359Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -228060,7 +228068,7 @@
  "269897": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -228142,7 +228150,7 @@
  "269899": {
   "_firstSeen": "2026-11-11T15:30:42.090775Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -228259,7 +228267,7 @@
  "269909": {
   "_firstSeen": "2026-11-11T00:30:45.665453Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -228331,7 +228339,7 @@
  "269914": {
   "_firstSeen": "2026-11-28T17:00:48.187655Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -228370,7 +228378,7 @@
  "269919": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -228811,7 +228819,7 @@
  "269953": {
   "_firstSeen": "2026-11-19T01:30:44.449737Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -228881,7 +228889,7 @@
  "269958": {
   "_firstSeen": "2026-11-11T15:30:42.090775Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -228923,7 +228931,7 @@
  "269959": {
   "_firstSeen": "2026-11-11T15:30:42.090775Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -229001,7 +229009,7 @@
  "269966": {
   "_firstSeen": "2026-11-07T15:00:45.287819Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -229281,7 +229289,7 @@
  "270004": {
   "_firstSeen": "2026-11-08T17:30:45.057564Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Smooth Hair"
@@ -229784,7 +229792,7 @@
  "270046": {
   "_firstSeen": "2026-11-19T18:30:52.983475Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -229897,7 +229905,7 @@
  "270052": {
   "_firstSeen": "2026-11-11T22:00:46.694301Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -230072,7 +230080,7 @@
  "270068": {
   "_firstSeen": "2026-11-11T00:30:45.665453Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -230177,7 +230185,7 @@
  "270071": {
   "_firstSeen": "2026-11-11T22:00:46.694301Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -230281,7 +230289,7 @@
  "270078": {
   "_firstSeen": "2026-11-14T21:30:46.331663Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -230352,7 +230360,7 @@
  "270080": {
   "_firstSeen": "2026-11-14T21:30:46.331663Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -230386,7 +230394,7 @@
  "270081": {
   "_firstSeen": "2026-11-08T17:30:45.057564Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -230417,7 +230425,7 @@
  "270082": {
   "_firstSeen": "2026-11-08T17:30:45.057564Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -230484,7 +230492,7 @@
  "270092": {
   "_firstSeen": "2026-11-11T22:00:46.694301Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -230761,7 +230769,7 @@
  "270107": {
   "_firstSeen": "2026-12-06T19:30:47.696023Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -231289,7 +231297,7 @@
  "270169": {
   "_firstSeen": "2026-11-12T20:30:46.424987Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -231367,7 +231375,7 @@
  "270171": {
   "_firstSeen": "2026-11-17T02:30:45.847754Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -231549,7 +231557,7 @@
  "270177": {
   "_firstSeen": "2026-11-12T20:30:46.424987Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -231653,7 +231661,7 @@
  "270184": {
   "_firstSeen": "2026-11-17T20:01:15.793499Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -231797,7 +231805,7 @@
  "270195": {
   "_firstSeen": "2026-11-13T01:30:41.883300Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -231826,12 +231834,14 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>I lived with children in my previous home.</p>\r\n<p>I have lived with cats in my previous home.</p>\r\n<p>The staff think I would do best in a home where there are no other cats.</p>\r\n<p>I am finding the shelter a little overwhelming, but when it's just you and me and some peace and quiet you'll see what a love bug I am.</p>\r\n<p>I would appreciate slow introductions to new people and places to help me feel safe.</p>\r\n<p>I would do best in a home with only adult humans.</p>\r\n<p>I love to be loved, but on my own terms! Let's brush up on some feline body language together!</p>",
   "type": "Cat",
   "weight": "12.4 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "XsyjExgZFPE"
+  ]
  },
  "270196": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Small Mixed Breed"
@@ -231908,7 +231918,7 @@
  "270203": {
   "_firstSeen": "2026-11-21T20:30:54.143151Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -232029,7 +232039,7 @@
  "270207": {
   "_firstSeen": "2026-11-21T20:30:54.143151Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -232414,7 +232424,7 @@
  "270233": {
   "_firstSeen": "2026-11-20T17:00:50.348860Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -232574,7 +232584,7 @@
  "270251": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -232612,7 +232622,7 @@
  "270253": {
   "_firstSeen": "2026-11-11T15:30:42.090775Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Bunny Rabbit"
@@ -232655,7 +232665,7 @@
  "270255": {
   "_firstSeen": "2026-11-23T02:00:44.878757Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -232766,7 +232776,7 @@
  "270258": {
   "_firstSeen": "2026-11-13T23:00:46.663418Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -233297,7 +233307,7 @@
  "270289": {
   "_firstSeen": "2026-11-12T20:30:46.424987Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -233843,7 +233853,7 @@
  "270339": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -234122,7 +234132,7 @@
  "270359": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -234235,7 +234245,7 @@
  "270362": {
   "_firstSeen": "2026-11-20T17:00:50.348860Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -234592,7 +234602,7 @@
  "270439": {
   "_firstSeen": "2026-12-05T21:00:54.820Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -234609,6 +234619,13 @@
   "name": "Tyson",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/b1ca3242e5f14160a12425c43ca7f5d0-1796071847-1796138281-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/1d8e81a559f84231b62b526dd1ec2cf9-1797203584-1797203584-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/54092d8aa1224ca2a97c92da685dff2e-1797203584-1797203584-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/0464b76762f44c8abddc0ece30b9ad25-1797203582-1797203582-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/8635cf4233b7486f9d455a31bf123eb1-1797203581-1797203581-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/3ec10b09ed5f46769c27fd061a37ca10-1797203580-1797203580-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/3a5b96e0aca8408cb5d66256d7827616-1797203580-1797203580-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/e78f87b6bf7849eea577e072c0287ff1-1797203579-1797203579-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/61bf6f0a4b5644689f10d4b259ed2eec-1796234536-1796234550-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/da0bd4c7983341b3aa7710217916f54f-1796234534-1796234534-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/b6882b151d814778a15d0c0591fd830f-1796071846-1796071862-jpeg/512---n",
@@ -234947,7 +234964,7 @@
  "270469": {
   "_firstSeen": "2026-11-25T03:00:47.000171Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -234981,7 +234998,7 @@
  "270474": {
   "_firstSeen": "2026-11-15T21:00:48.200291Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -235423,7 +235440,7 @@
  "270527": {
   "_firstSeen": "2026-12-02T23:30:49.865715Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Dutch"
@@ -235596,7 +235613,7 @@
  "270547": {
   "_firstSeen": "2026-12-04T12:30:47.466480Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -235842,7 +235859,7 @@
  "270608": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -235988,7 +236005,7 @@
  "270626": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -236019,7 +236036,7 @@
  "270628": {
   "_firstSeen": "2026-11-18T19:30:52.723906Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -236064,7 +236081,7 @@
  "270629": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -236091,12 +236108,14 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>I would appreciate slow introductions to new people and places to help me feel safe.</p>\r\n<p>Cheek and chin scratches make me so happy!</p>",
   "type": "Cat",
   "weight": "7.015625 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "Oovj-i69Cyc"
+  ]
  },
  "270630": {
   "_firstSeen": "2026-11-14T17:30:50.031085Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -236134,7 +236153,7 @@
  "270636": {
   "_firstSeen": "2026-11-18T19:30:52.723906Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -236872,7 +236891,7 @@
  "270678": {
   "_firstSeen": "2026-11-15T21:00:48.200291Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -236985,7 +237004,7 @@
  "270682": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -237064,7 +237083,7 @@
  "270686": {
   "_firstSeen": "2026-11-19T18:30:52.983475Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -237336,7 +237355,7 @@
  "270708": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -237431,7 +237450,7 @@
  "270715": {
   "_firstSeen": "2026-11-19T18:30:52.983475Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -237890,7 +237909,7 @@
  "270752": {
   "_firstSeen": "2026-11-19T01:30:44.449737Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -238164,7 +238183,7 @@
  "270777": {
   "_firstSeen": "2026-11-19T18:30:52.983475Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Medium Mixed Breed"
@@ -238255,7 +238274,7 @@
  "270781": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -238522,7 +238541,7 @@
  "270804": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Lionhead"
@@ -238559,7 +238578,7 @@
  "270805": {
   "_firstSeen": "2026-11-16T19:00:48.312397Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Lionhead"
@@ -239058,7 +239077,7 @@
  "270849": {
   "_firstSeen": "2026-11-20T17:00:50.348860Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -239620,7 +239639,7 @@
  "270895": {
   "_firstSeen": "2026-11-29T22:00:53.603842Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -239872,7 +239891,7 @@
  "270915": {
   "_firstSeen": "2026-11-20T17:00:50.348860Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -240037,7 +240056,7 @@
  "270921": {
   "_firstSeen": "2026-11-20T17:00:50.348860Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -240068,7 +240087,7 @@
  "270923": {
   "_firstSeen": "2026-11-20T17:00:50.348860Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -240137,7 +240156,7 @@
  "270925": {
   "_firstSeen": "2026-11-20T23:30:49.778431Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "14 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -240201,7 +240220,7 @@
  "270933": {
   "_firstSeen": "2026-11-19T18:30:52.983475Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -240327,7 +240346,7 @@
  "270945": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -240705,7 +240724,7 @@
  "271020": {
   "_firstSeen": "2026-11-25T03:00:47.000171Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -240772,7 +240791,7 @@
  "271022": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -240803,7 +240822,7 @@
  "271023": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -240834,7 +240853,7 @@
  "271026": {
   "_firstSeen": "2026-11-21T20:30:54.143151Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -241046,7 +241065,7 @@
  "271039": {
   "_firstSeen": "2026-11-21T20:30:54.143151Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -241334,7 +241353,7 @@
  "271069": {
   "_firstSeen": "2026-11-20T17:00:50.348860Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -241347,7 +241366,7 @@
   "intakeDate": "2026-11-18T21:02:00Z",
   "link": "https://nycacc.app/browse/271069",
   "location": "Manhattan",
-  "locationInShelter": "Cat Holding Room",
+  "locationInShelter": "Cat Adoptions Room #2",
   "name": "Puma",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/328b18f726c14d0385855e7da83b46bd-1795409848-1795409859-jpeg/512---n",
@@ -241401,7 +241420,7 @@
  "271075": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -241433,7 +241452,7 @@
  "271076": {
   "_firstSeen": "2026-12-05T21:00:54.820Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -241785,7 +241804,7 @@
  "271114": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -241893,7 +241912,7 @@
  "271140": {
   "_firstSeen": "2026-11-23T02:00:44.878757Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -242159,7 +242178,7 @@
  "271157": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -242368,7 +242387,7 @@
  "271171": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -242506,7 +242525,7 @@
  "271181": {
   "_firstSeen": "2026-11-24T19:30:49.757793Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -242681,7 +242700,7 @@
  "271186": {
   "_firstSeen": "2026-11-20T23:30:49.778431Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -242754,7 +242773,7 @@
  "271188": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -243095,7 +243114,7 @@
  "271212": {
   "_firstSeen": "2026-11-21T20:30:54.143151Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -243193,7 +243212,7 @@
  "271218": {
   "_firstSeen": "2026-11-24T08:00:52.028563Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -243227,7 +243246,7 @@
  "271219": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -243331,7 +243350,7 @@
  "271223": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -243463,7 +243482,7 @@
  "271231": {
   "_firstSeen": "2026-12-02T23:30:49.865715Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -243603,7 +243622,7 @@
  "271239": {
   "_firstSeen": "2026-11-24T19:30:49.757793Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -243669,7 +243688,7 @@
  "271242": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -243683,7 +243702,7 @@
   "intakeDate": "2026-11-20T22:47:00Z",
   "link": "https://nycacc.app/browse/271242",
   "location": "Manhattan",
-  "locationInShelter": "Cat Spay/Neuter Room",
+  "locationInShelter": "Cat Adoptions Room #2",
   "name": "Pumpkin ",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/acca24d5270b4bce9bce28075d840294-1795577442-1795577454-jpeg/512---n",
@@ -243696,12 +243715,14 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>I am looking for a home with a patient person.</p>\r\n<p>I can be slow to adjust to new environments. I prefer to take things at my own pace.</p>\r\n<p>My favorite pastime is being visually admired! Pet me with your eyes!</p>",
   "type": "Cat",
   "weight": "6.2 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "BOh10PRAvlk"
+  ]
  },
  "271245": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -243734,7 +243755,7 @@
  "271246": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -243818,7 +243839,7 @@
  "271248": {
   "_firstSeen": "2026-12-05T03:00:47.210755Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -243853,7 +243874,7 @@
  "271255": {
   "_firstSeen": "2026-11-24T19:30:49.757793Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -243889,6 +243910,7 @@
   "type": "Dog",
   "weight": "47 lbs",
   "youTubeIds": [
+   "OhAqx7aAIXM",
    "zjxy7MVR6kg"
   ]
  },
@@ -244001,7 +244023,7 @@
  "271264": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -244102,7 +244124,7 @@
  "271268": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -244339,7 +244361,7 @@
  "271297": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -244478,7 +244500,7 @@
  "271312": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -244546,7 +244568,7 @@
  "271315": {
   "_firstSeen": "2026-11-27T17:00:51.225353Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -244770,7 +244792,7 @@
  "271334": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -244803,7 +244825,7 @@
  "271336": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -245011,7 +245033,7 @@
  "271357": {
   "_firstSeen": "2026-11-26T04:30:46.463053Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -245078,7 +245100,7 @@
  "271368": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -245117,7 +245139,7 @@
  "271369": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -245143,7 +245165,9 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>I am looking for a home with a patient person.</p>\r\n<p>I can be slow to adjust to new environments. I prefer to take things at my own pace.</p>",
   "type": "Cat",
   "weight": "6 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "5bo9DaBrF9o"
+  ]
  },
  "271383": {
   "_firstSeen": "2026-11-23T23:00:45.483738Z",
@@ -245248,7 +245272,7 @@
  "271410": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "11 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -245278,7 +245302,7 @@
  "271412": {
   "_firstSeen": "2026-11-28T17:00:48.187655Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -245419,7 +245443,7 @@
  "271418": {
   "_firstSeen": "2026-12-06T02:30:42.393903Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Months",
   "breeds": [
    "Medium Mixed Breed"
@@ -245460,7 +245484,7 @@
  "271419": {
   "_firstSeen": "2026-11-30T14:30:46.633703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -245502,7 +245526,7 @@
  "271426": {
   "_firstSeen": "2026-11-25T22:30:49.799364Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -245572,7 +245596,7 @@
  "271445": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -245613,8 +245637,8 @@
  "271451": {
   "_firstSeen": "2026-11-29T22:00:53.603842Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
-  "age": "10 Weeks",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
+  "age": "11 Weeks",
   "breeds": [
    "Domestic Short Hair"
   ],
@@ -245644,8 +245668,8 @@
  "271452": {
   "_firstSeen": "2026-11-29T22:00:53.603842Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
-  "age": "10 Weeks",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
+  "age": "11 Weeks",
   "breeds": [
    "Domestic Short Hair"
   ],
@@ -245808,7 +245832,7 @@
  "271477": {
   "_firstSeen": "2026-12-02T23:30:49.865715Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -245907,7 +245931,7 @@
  "271487": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -246114,7 +246138,7 @@
  "271493": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -246221,7 +246245,7 @@
  "271506": {
   "_firstSeen": "2026-11-28T00:30:50.233387Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -246318,7 +246342,7 @@
  "271513": {
   "_firstSeen": "2026-11-28T00:30:50.233387Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -246444,7 +246468,7 @@
  "271523": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Small Mixed Breed"
@@ -246481,6 +246505,7 @@
   "type": "Dog",
   "weight": "8.8 lbs",
   "youTubeIds": [
+   "K309UNyChe0",
    "LPozf26_-64"
   ]
  },
@@ -246655,7 +246680,7 @@
  "271562": {
   "_firstSeen": "2026-11-28T00:30:50.233387Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -246686,7 +246711,7 @@
  "271567": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -246749,7 +246774,7 @@
  "271572": {
   "_firstSeen": "2026-11-29T22:00:53.603842Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -246780,7 +246805,7 @@
  "271575": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -246876,7 +246901,7 @@
  "271583": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -246944,7 +246969,7 @@
  "271609": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -246958,7 +246983,7 @@
   "intakeDate": "2026-11-25T06:14:00Z",
   "link": "https://nycacc.app/browse/271609",
   "location": "Manhattan",
-  "locationInShelter": "Cat Spay/Neuter Room",
+  "locationInShelter": "Cat Adoptions Room #1",
   "name": "Pompos",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/eef1f949df8348de955e49c82e55e868-1796521851-1796521856-jpeg/512---n",
@@ -246976,7 +247001,7 @@
  "271610": {
   "_firstSeen": "2026-11-28T23:00:48.164234Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -247010,7 +247035,7 @@
  "271611": {
   "_firstSeen": "2026-11-28T23:00:48.164234Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -247081,7 +247106,7 @@
  "271613": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -247152,7 +247177,7 @@
  "271615": {
   "_firstSeen": "2026-11-28T17:00:48.187655Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -247184,7 +247209,7 @@
  "271616": {
   "_firstSeen": "2026-11-28T17:00:48.187655Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -247250,7 +247275,7 @@
  "271618": {
   "_firstSeen": "2026-11-28T17:00:48.187655Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -247320,7 +247345,7 @@
  "271621": {
   "_firstSeen": "2026-11-29T14:30:45.268305Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -247334,7 +247359,7 @@
   "intakeDate": "2026-11-25T15:38:00Z",
   "link": "https://nycacc.app/browse/271621",
   "location": "Manhattan",
-  "locationInShelter": "Cat Isolation Room #1",
+  "locationInShelter": "Cat Holding Room",
   "name": "Woodstock",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/3b059d782f1942be900a542c58adc962-1796829297-1796829306-jpeg/512---n",
@@ -247349,7 +247374,9 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>My history is a mystery and my friends here do not know much about me yet!</p>\r\n<p>I have lived with cats in my previous home.</p>\r\n<p>I can be slow to adjust to new environments. I prefer to take things at my own pace.</p>",
   "type": "Cat",
   "weight": "8 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "nrEiCAqRUJA"
+  ]
  },
  "271622": {
   "_firstSeen": "2026-11-28T17:00:48.187655Z",
@@ -247464,7 +247491,7 @@
  "271636": {
   "_firstSeen": "2026-11-27T17:00:51.225353Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -247574,7 +247601,7 @@
  "271644": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -247605,7 +247632,7 @@
  "271646": {
   "_firstSeen": "2026-12-06T19:30:47.696023Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -247743,7 +247770,7 @@
  "271650": {
   "_firstSeen": "2026-12-01T05:00:44.022962Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Rabbit - Domestic"
@@ -247827,7 +247854,7 @@
  "271662": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -248176,7 +248203,7 @@
  "271714": {
   "_firstSeen": "2026-12-02T23:30:49.865715Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -248251,7 +248278,7 @@
  "271719": {
   "_firstSeen": "2026-12-02T23:30:49.865715Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Months",
   "breeds": [
    "Medium Mixed Breed"
@@ -248574,7 +248601,7 @@
  "271758": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -248944,7 +248971,7 @@
  "271820": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -249048,7 +249075,7 @@
  "271839": {
   "_firstSeen": "2026-12-02T23:30:49.865715Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -249079,7 +249106,7 @@
  "271840": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -249109,7 +249136,7 @@
  "271841": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -249140,7 +249167,7 @@
  "271842": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -249266,7 +249293,7 @@
  "271859": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -249305,7 +249332,7 @@
  "271864": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -249418,7 +249445,7 @@
  "271875": {
   "_firstSeen": "2026-12-13T06:30:41.145685Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -249577,7 +249604,7 @@
  "271886": {
   "_firstSeen": "2026-12-02T23:30:49.865715Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "13 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -249918,7 +249945,7 @@
  "271912": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -249951,7 +249978,7 @@
  "271913": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -249985,7 +250012,7 @@
  "271914": {
   "_firstSeen": "2026-12-02T23:30:49.865715Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -250055,7 +250082,7 @@
  "271924": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Smooth Hair"
@@ -250209,7 +250236,7 @@
  "271943": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -250247,7 +250274,7 @@
  "271944": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -250314,7 +250341,7 @@
  "271946": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -250359,7 +250386,7 @@
  "271948": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -250435,7 +250462,7 @@
  "271951": {
   "_firstSeen": "2026-12-02T01:00:44.708833Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -250504,7 +250531,7 @@
  "271962": {
   "_firstSeen": "2026-12-06T19:30:47.696023Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -250538,7 +250565,7 @@
  "272004": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -250555,6 +250582,10 @@
   "locationInShelter": "116 - Dog Adoptions A-2",
   "name": "Ion",
   "photos": [
+   "https://nycacc.shelterbuddy.com/storage/image/061cb655d13f4d3c9ef99c19c3e6160b-1797212844-1797212853-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/aeb69aec2b04485c917d9a8749f837bd-1797212846-1797212846-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/091fd82055fa4373a4ad1d410d9a8ed3-1797212844-1797212844-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/a5ec00889a9b4821bff9cf1e019a783c-1797212843-1797212843-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/5b326a649e0a49739e53ab4ee6277003-1796414670-1797189270-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/f1030d9cb5c74cdeaf390c61b24e0d64-1796414655-1797189255-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/453b60bd65eb453484343ce7653431dc-1796160167-1796160176-jpeg/512---n"
@@ -250571,7 +250602,7 @@
  "272007": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -250710,7 +250741,7 @@
  "272015": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -250845,7 +250876,7 @@
  "272031": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -250910,7 +250941,7 @@
  "272033": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -250973,7 +251004,7 @@
  "272042": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -251070,7 +251101,7 @@
  "272046": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -251101,7 +251132,7 @@
  "272047": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -251136,7 +251167,7 @@
  "272048": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -251236,7 +251267,7 @@
  "272053": {
   "_firstSeen": "2026-12-06T19:30:47.696023Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -251305,7 +251336,7 @@
  "272056": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -251336,7 +251367,7 @@
  "272058": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -251366,7 +251397,9 @@
   "summaryHtml": "<p>I'm available for adoption at a Mobile Adoption Event\r\n\r\nSaturday, December 12 | 12pm - 4pm\r\nAssemblymember Grace Lee\r\n466 Grand St, New York, NY 10002\r\nAdoptions are in-person and first come, first served, so make sure to get there early. I can't wait to meet you!  </p>\r\n\r\n\r\n<p>What my friends at ACC say about me:</p>\r\n<p>My history is a mystery and my friends here do not know much about me yet!</p>\r\n<p>It is unknown if I have ever lived with other animals or children.</p>\r\n<p>I love getting pets and - you guessed it - snuggles!</p>\r\n<p>I would appreciate slow introductions to new people and places to help me feel safe.</p>",
   "type": "Cat",
   "weight": "10.5 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "6GsPZoCREOI"
+  ]
  },
  "272061": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
@@ -251438,7 +251471,7 @@
  "272066": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -251464,7 +251497,9 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>My history is a mystery and my friends here do not know much about me yet!</p>\r\n<p>Cheek and chin scratches make me so happy!</p>\r\n<p>I would appreciate slow introductions to new people and places to help me feel safe.</p>",
   "type": "Cat",
   "weight": "12.5 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "j254psp1uTI"
+  ]
  },
  "272074": {
   "_firstSeen": "2026-12-07T01:30:42.222732Z",
@@ -251504,7 +251539,7 @@
  "272075": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Small Mixed Breed"
@@ -251602,7 +251637,7 @@
  "272079": {
   "_firstSeen": "2026-12-12T16:00:44.701965Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -251635,7 +251670,7 @@
  "272082": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -251806,7 +251841,7 @@
  "272093": {
   "_firstSeen": "2026-12-05T21:00:54.820Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -251835,7 +251870,9 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>I can be slow to adjust to new environments. I prefer to take things at my own pace.</p>\r\n<p>I love to be loved, but on my own terms! Let's brush up on some feline body language together!</p>",
   "type": "Cat",
   "weight": "8.33 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "YSEYYDC7P3Q"
+  ]
  },
  "272095": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
@@ -251872,7 +251909,7 @@
  "272096": {
   "_firstSeen": "2026-12-06T19:30:47.696023Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -251903,7 +251940,7 @@
  "272097": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -251934,7 +251971,7 @@
  "272098": {
   "_firstSeen": "2026-12-07T01:30:42.222732Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -251965,7 +252002,7 @@
  "272099": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -251996,7 +252033,7 @@
  "272100": {
   "_firstSeen": "2026-12-07T01:30:42.222732Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -252195,7 +252232,7 @@
  "272120": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -252265,7 +252302,7 @@
  "272124": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -252331,7 +252368,7 @@
  "272126": {
   "_firstSeen": "2026-12-05T03:00:47.210755Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -252366,7 +252403,7 @@
  "272133": {
   "_firstSeen": "2026-12-04T21:00:52.384252Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -252400,7 +252437,7 @@
  "272145": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Months",
   "breeds": [
    "Smooth Hair"
@@ -252436,7 +252473,7 @@
  "272148": {
   "_firstSeen": "2026-12-03T23:00:47.765109Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -252593,7 +252630,7 @@
  "272157": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Small Mixed Breed"
@@ -252667,7 +252704,7 @@
  "272168": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -252681,7 +252718,7 @@
   "intakeDate": "2026-12-03T15:49:00Z",
   "link": "https://nycacc.app/browse/272168",
   "location": "Manhattan",
-  "locationInShelter": "Large Dog Adoptions",
+  "locationInShelter": "110 Dog Adoptions",
   "name": "Roo Roo",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/78ecb9daf7b54a719350dcd2691053df-1796313666-1796313666-jpeg/512---n"
@@ -252764,7 +252801,7 @@
  "272207": {
   "_firstSeen": "2026-12-06T19:30:47.696023Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -252794,7 +252831,7 @@
  "272208": {
   "_firstSeen": "2026-12-07T01:30:42.222732Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -252855,7 +252892,7 @@
  "272210": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -252885,7 +252922,7 @@
  "272211": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -252921,7 +252958,7 @@
  "272215": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -253014,7 +253051,7 @@
  "272224": {
   "_firstSeen": "2026-12-07T01:30:42.222732Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -253041,7 +253078,9 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>My history is a mystery and my friends here do not know much about me yet!</p>\r\n<p>I would appreciate slow introductions to new people and places to help me feel safe.</p>\r\n<p>I would do best in a home without very tiny humans, although I could be open to older human children once I meet them.</p>",
   "type": "Cat",
   "weight": "8.22 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "HwLcTk8shPo"
+  ]
  },
  "272228": {
   "_firstSeen": "2026-12-07T01:30:42.222732Z",
@@ -253206,7 +253245,7 @@
  "272246": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -253531,7 +253570,7 @@
  "272272": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -253564,7 +253603,7 @@
  "272275": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -253595,7 +253634,7 @@
  "272276": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -253626,7 +253665,7 @@
  "272277": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -253657,7 +253696,7 @@
  "272287": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -253689,7 +253728,7 @@
  "272292": {
   "_firstSeen": "2026-12-06T19:30:47.696023Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -253785,7 +253824,7 @@
  "272309": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -253815,7 +253854,7 @@
  "272311": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -253846,7 +253885,7 @@
  "272316": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Bunny Rabbit"
@@ -253973,7 +254012,7 @@
  "272341": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Large Mixed Breed"
@@ -254040,7 +254079,7 @@
  "272344": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "13 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -254167,7 +254206,7 @@
  "272366": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "German Shepherd"
@@ -254274,7 +254313,7 @@
  "272377": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Small Mixed Breed"
@@ -254304,7 +254343,7 @@
  "272381": {
   "_firstSeen": "2026-12-06T19:30:47.696023Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -254558,7 +254597,7 @@
  "272397": {
   "_firstSeen": "2026-12-09T09:00:42.137146Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -254588,7 +254627,7 @@
  "272403": {
   "_firstSeen": "2026-12-10T14:30:45.787714Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -254621,12 +254660,14 @@
   "summaryHtml": "<strong><span style=\"--siq-bio:1;\">Meet Mocha!</span></strong><br />\r\nMocha arrived at ACC as a stray, brought in by the police after being dropped off at a precinct by a member of the public. This sweet boy is very friendly, though he was a little shy at first. He's a real treat to be around, always ready to make new friends!<br /><br />\r\n\r\n<strong>My Ideal Home</strong><br />\r\nMocha will thrive in a home that provides daily mental and physical activity to keep him engaged and happy. He loves long-lasting chews, food puzzles, and hide-and-seek games, which are great ways to positively direct his energy and enthusiasm.<br /><br />\r\n\r\n<strong>Good with Kids?</strong><br />\r\nMocha does best in an adult-only home.<br /><br />\r\n\r\n<strong>Good with Other Pets?</strong><br />\r\nWe don't know yet how Mocha does with other pets.<br /><br />\r\n\r\n<strong>Leash Manners</strong><br />\r\nMocha walks with mild leash tension and doesn't react to people. He's easy to get ready for walks and enjoys his time out and about.<br /><br />\r\n\r\n<strong>Overall Health</strong><br />\r\nMocha arrived a bit thin with some wounds, and is now eating well and much more comfortable. He is otherwise healthy and ready for a home.<br /><br />\r\n\r\n<strong>Other Fun Facts</strong><br />\r\nMocha is quite the charmer! He loves attention and will readily approach for pets. He takes treats with enthusiasm and enjoys engaging with toys. He's a sweet and sociable dog who will make a wonderful companion.",
   "type": "Dog",
   "weight": "40 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "Ed4CeT6Dlck"
+  ]
  },
  "272412": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -254701,7 +254742,7 @@
  "272414": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -254732,7 +254773,7 @@
  "272415": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Medium Hair"
@@ -254927,7 +254968,7 @@
  "272439": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -254944,6 +254985,12 @@
   "locationInShelter": "PAC - Dog Room",
   "name": "Oolong Tea",
   "photos": [
+   "https://nycacc.shelterbuddy.com/storage/image/1436319fb91049818608454ebb63bf96-1797202946-1797216798-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/7853a1e36f1e419f8cef465aa3cc471d-1797202946-1797202946-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/f5ccee55c9cf4980959fe29a0633bf08-1797202945-1797202945-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/b833dc14a135415d9a7826f5b96cab8d-1797202945-1797202945-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/151a704d385b4461a9e79b1b1bfc5766-1797202944-1797202944-jpeg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/9a4f2a7d2a9f45079a89a1c761cdfe73-1797202944-1797202944-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/b9d7de9abdce44b888e093fd0cdda7ee-1796932652-1796932658-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/a4056cbb4de24d3bb1bfb0d97b56f737-1796932652-1796932652-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/c00cd67e58bc484bb0b5f74f7f83536d-1796579378-1796579778-jpg/512---n",
@@ -254961,7 +255008,7 @@
  "272440": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -254990,7 +255037,9 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>My history is a mystery and my friends here do not know much about me yet!</p>\r\n<p>Cheek and chin scratches make me so happy!</p>\r\n<p>I have medical needs that staff will address with you when you meet me.</p>",
   "type": "Cat",
   "weight": "4.29 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "CVMW1FT9Rqc"
+  ]
  },
  "272453": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
@@ -255123,7 +255172,7 @@
  "272471": {
   "_firstSeen": "2026-12-12T01:00:45.694215Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -255217,7 +255266,7 @@
  "272474": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -255234,6 +255283,12 @@
   "locationInShelter": "114 - Dog Adoptions A-1",
   "name": "Diamond",
   "photos": [
+   "https://nycacc.shelterbuddy.com/storage/image/2a1201b77a6544d284c75cfd2441a38d-1797211315-1797211323-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/4ee519fd748447629511d986405e032f-1797211315-1797211315-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/25addbc57e8a41c8bd700871e8db830d-1797211313-1797211313-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/59f8d3be338b476093a5bdb46b8ad538-1797211312-1797211312-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/1effa58bae704db99a006fe26d47f67a-1797211312-1797211312-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/7f590053baad44b2a19b3f76b7fb6e17-1797211311-1797211311-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/aa0a0e3bae534f6da834ba0f5eb77aea-1797130566-1797130576-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/82e9bbd0ff6649b7aba8630b5453065d-1796584018-1796584190-jpg/512---n"
   ],
@@ -255249,7 +255304,7 @@
  "272495": {
   "_firstSeen": "2026-12-12T01:00:45.694215Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -255313,7 +255368,7 @@
  "272502": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -255341,12 +255396,14 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>I lived with children in my previous home.</p>\r\n<p>Cheek and chin scratches make me so happy!</p>\r\n<p>I am not one to sit still! I will flourish in a home with someone that will keep me mentally and physically active!</p>\r\n<p>I would appreciate slow introductions to new people and places to help me feel safe.</p>",
   "type": "Cat",
   "weight": "5.1 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "YVdPmFwrLi4"
+  ]
  },
  "272504": {
   "_firstSeen": "2026-12-08T00:00:47.396703Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -255412,7 +255469,7 @@
  "272512": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "10 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -255443,7 +255500,7 @@
  "272526": {
   "_firstSeen": "2026-12-08T22:30:49.017634Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -255608,7 +255665,7 @@
  "272546": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -255641,12 +255698,14 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>I am a sweet, social, older gal, looking for the perfect forever home!</p>\r\n<p>I have medical needs that staff will address with you when you meet me.</p>\r\n<p>I have lived with cats in my previous home.</p>",
   "type": "Cat",
   "weight": "6.48 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "I7kgIYGJEtc"
+  ]
  },
  "272547": {
   "_firstSeen": "2026-12-10T00:30:45.461466Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -255660,7 +255719,7 @@
   "intakeDate": "2026-12-07T17:04:00Z",
   "link": "https://nycacc.app/browse/272547",
   "location": "Manhattan",
-  "locationInShelter": "Cat Holding Room",
+  "locationInShelter": "Cat Adoptions Room #2",
   "name": "Duloc",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/ef2e752d50514467b7cc524fc416976e-1797004988-1797012859-jpeg/512---n",
@@ -255678,7 +255737,7 @@
  "272556": {
   "_firstSeen": "2026-12-12T16:00:44.701965Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -255852,7 +255911,7 @@
  "272561": {
   "_firstSeen": "2026-12-12T01:00:45.694215Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -255984,7 +256043,7 @@
  "272585": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -256093,7 +256152,7 @@
  "272610": {
   "_firstSeen": "2026-12-12T01:00:45.694215Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "6 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -256216,7 +256275,7 @@
  "272629": {
   "_firstSeen": "2026-12-12T01:00:45.694215Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -256343,7 +256402,7 @@
  "272649": {
   "_firstSeen": "2026-12-12T16:00:44.701965Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "14 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -256374,7 +256433,7 @@
  "272672": {
   "_firstSeen": "2026-12-10T14:30:45.787714Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -256406,7 +256465,7 @@
  "272673": {
   "_firstSeen": "2026-12-10T14:30:45.787714Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -256420,7 +256479,7 @@
   "intakeDate": "2026-12-08T21:23:00Z",
   "link": "https://nycacc.app/browse/272673",
   "location": "Manhattan",
-  "locationInShelter": "Cat Holding Room",
+  "locationInShelter": "Cat Adoptions Room #1",
   "name": "Oreo",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/834a17245b6b489dbe0a6b40ae0f361a-1796997518-1796997523-jpeg/512---n",
@@ -256438,7 +256497,7 @@
  "272685": {
   "_firstSeen": "2026-12-12T01:00:45.694215Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -256502,7 +256561,7 @@
  "272699": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Small Mixed Breed"
@@ -256595,7 +256654,7 @@
  "272713": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -256625,7 +256684,7 @@
  "272718": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -256689,7 +256748,7 @@
  "272732": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -256719,7 +256778,7 @@
  "272733": {
   "_firstSeen": "2026-12-13T06:30:41.145685Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -256749,7 +256808,7 @@
  "272734": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -256779,7 +256838,7 @@
  "272743": {
   "_firstSeen": "2026-12-13T06:30:41.145685Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "1 Year",
   "breeds": [
    "Domestic Short Hair"
@@ -256936,7 +256995,7 @@
  "272750": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "13 Years",
   "breeds": [
    "Medium Mixed Breed"
@@ -256952,6 +257011,13 @@
   "locationInShelter": "119 - Dog Adoptions B-2",
   "name": "Prince",
   "photos": [
+   "https://nycacc.shelterbuddy.com/storage/image/d5e9bc5fedb542f0b9be1b92b070f70f-1797214544-1797214561-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/2cbe04f7c7514a14a457f13a41a48e2e-1797214546-1797214546-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/0d13fb9bd33e4260b09a122eecf76039-1797214540-1797214540-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/f8a0634c746f42118b900ba12c631d55-1797214534-1797214534-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/aaf382d9c600452cab5e6b2ce04a77a6-1797214533-1797214533-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/37d3671ef87c44acb651d0b62735011b-1797214533-1797214533-jpg/512---n",
+   "https://nycacc.shelterbuddy.com/storage/image/f98b22b2ca6648c889e5b194d68cab91-1797214533-1797214533-jpg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/753858c719ef40cd870148b3146831dc-1797114434-1797114438-jpeg/512---n",
    "https://nycacc.shelterbuddy.com/storage/image/d9601bfedba449b7a1cd5019d485bd93-1796942320-1796942325-jpeg/512---n"
   ],
@@ -256999,7 +257065,7 @@
  "272757": {
   "_firstSeen": "2026-12-11T07:30:46.337411Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -257131,7 +257197,7 @@
  "272806": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257161,7 +257227,7 @@
  "272808": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257175,7 +257241,7 @@
   "intakeDate": "2026-12-10T15:43:00Z",
   "link": "https://nycacc.app/browse/272808",
   "location": "Manhattan",
-  "locationInShelter": "Cat Holding Room",
+  "locationInShelter": "PAC - Room 107",
   "name": "Granola ",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/b9b4588264a04dfd83a7c820de9ab910-1796966901-1796966906-jpeg/512---n",
@@ -257190,12 +257256,14 @@
   "summaryHtml": "<p>What my friends at ACC say about me:</p>\r\n<p>My history is a mystery and my friends here do not know much about me yet!</p>\r\n<p>Cheek and chin scratches make me so happy!</p>\r\n<p>I'll need daily interaction with you as I get used to my new life.</p>\r\n<p>Granola is lying in his den as the assessor approaches, slightly tense with dilated pupils as the kennel door is opened. He is initially hesitant to exit the den, remaining in it as he is spoken to softly. He allows the assessor to place treats directly in front of him, quickly leaning forward to eat them. Granola allows petting on the head and cheeks and comes halfway out of the den as the clear door is lifted, looking around with his tail held low before backing into the den again. Granola appears highly treat motivated and is able to be coaxed out of the den using a trail of treats. Once at the front of the kennel, he leans forward to sniff the assessor's hand, beginning to softly head bunt it as he is spoken to. After a few seconds of petting he begins making biscuits, body appearing to relax as he holds his tail high in a question mark position. Granola is able to be easily picked up and held for a couple seconds before beginning to squirm to be placed back down. When settled back into his kennel, he remains at the front, continuing to allow and lean into all further petting before going to eat his dry food as he is pet.</p>\r\n\r\n<p>Granola interacts with the observer, solicits and appreciates attention, is easy to handle and tolerates all petting. We recommend that Granola go to a home with some cat experience preferred and be well counseled in new home adjustment and decompression. </p>",
   "type": "Cat",
   "weight": "9.6 lbs",
-  "youTubeIds": []
+  "youTubeIds": [
+   "7mWVPnI3CLI"
+  ]
  },
  "272811": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257227,7 +257295,7 @@
  "272822": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257258,7 +257326,7 @@
  "272829": {
   "_firstSeen": "2026-12-12T16:00:44.701965Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "2 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257321,7 +257389,7 @@
  "272835": {
   "_firstSeen": "2026-12-12T01:00:45.694215Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257351,7 +257419,7 @@
  "272851": {
   "_firstSeen": "2026-12-12T16:00:44.701965Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "13 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257416,7 +257484,7 @@
  "272886": {
   "_firstSeen": "2026-12-13T06:30:41.145685Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "15 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257447,7 +257515,7 @@
  "272903": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257461,10 +257529,10 @@
   "intakeDate": "2026-12-11T18:02:00Z",
   "link": "https://nycacc.app/browse/272903",
   "location": "Queens",
-  "locationInShelter": "174 - Feline Pre-Exam",
+  "locationInShelter": "204 - Cat Adoptions A",
   "name": "Kiwi",
   "photos": [
-   "https://nycacc.shelterbuddy.com/storage/image/b43a1ff5b1fa4bfc968e2de3134498cc-1797103596-1797103602-jpeg/512---n"
+   "https://nycacc.shelterbuddy.com/storage/image/fabb9baf03c547ceb533d68916e59b24-1797206624-1797206655-jpeg/512---n"
   ],
   "size": "Medium",
   "spayedNeutered": "no",
@@ -257478,7 +257546,7 @@
  "272930": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257491,7 +257559,7 @@
   "intakeDate": "2026-12-11T21:20:00Z",
   "link": "https://nycacc.app/browse/272930",
   "location": "Queens",
-  "locationInShelter": "174 - Feline Pre-Exam",
+  "locationInShelter": "204 - Cat Adoptions A",
   "name": "Mr. Gato",
   "photos": [
    "https://nycacc.shelterbuddy.com/storage/image/299543a6a2fd4ba2af6c2b44c823060a-1797028641-1797028660-jpeg/512---n",
@@ -257509,7 +257577,7 @@
  "272975": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Months",
   "breeds": [
    "Domestic Medium Hair"
@@ -257540,7 +257608,7 @@
  "272980": {
   "_firstSeen": "2026-12-13T22:30:45.559614Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "3 Months",
   "breeds": [
    "Domestic Short Hair"
@@ -257644,7 +257712,7 @@
  "29115": {
   "_firstSeen": "2026-10-12T23:00:44.026250Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -257760,7 +257828,7 @@
  "33504": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "12 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -258271,7 +258339,7 @@
  "75060": {
   "_firstSeen": "2026-10-19T18:30:48.530107Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "9 Years",
   "breeds": [
    "Large Mixed Breed"
@@ -258416,7 +258484,7 @@
  "81720": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "7 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -258456,7 +258524,7 @@
  "81861": {
   "_firstSeen": "2026-11-20T17:00:50.348860Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "8 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -258616,7 +258684,7 @@
  "93247": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "4 Years",
   "breeds": [
    "Domestic Short Hair"
@@ -258654,7 +258722,7 @@
  "93248": {
   "_firstSeen": "2026-05-26T12:30:49.863493Z",
   "_gone": false,
-  "_lastSeen": "2026-12-13T22:30:45.559614Z",
+  "_lastSeen": "2026-12-14T10:00:40.852727Z",
   "age": "5 Years",
   "breeds": [
    "Domestic Short Hair"
